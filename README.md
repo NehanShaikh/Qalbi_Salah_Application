@@ -31,7 +31,7 @@ You can also find the APK under the repository's **Releases** section.
 
 ## 📲 Installation Instructions
 
-1. Download `Qalbi-Salah.apk`.
+1. Download `Qalbi_Salah.apk`.
 2. Open the downloaded APK on your Android phone.
 3. Allow installation from this source if Android asks.
 4. Complete the installation.

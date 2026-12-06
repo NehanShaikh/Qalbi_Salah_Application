@@ -25,7 +25,7 @@ The app helps Muslims stay connected with their daily Salah through mosque-based
 
 **Latest Version: 1.0.0**
 
-[Download Qalbi Salah APK](https://github.com/NehanShaikh/Qalbi_Salah_CONF/releases/latest)
+[Download Qalbi Salah APK](https://github.com/NehanShaikh/Qalbi_Salah_Application/releases/latest)
 
 You can also find the APK under the repository's **Releases** section.
 
